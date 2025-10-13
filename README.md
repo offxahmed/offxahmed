@@ -65,9 +65,9 @@ Here are some of my projects that are in progress:
 ---
 
 ## ✨ Contact Me {#contact-me}
-- 📧 Email: [ahmed.pervaiz@email.com](mailto:ahmed.pervaiz@email.com)
-- 💼 LinkedIn: [linkedin.com/in/ahmed-pervaiz](https://linkedin.com/in/ahmed-pervaiz)
-- 🌐 Portfolio: [ahmedpervaiz.dev](https://ahmedpervaiz.dev)
+- 📧 Email: [ahmed.pervaiz2212@email.com](mailto:ahmed.pervaiz@email.com)
+- 💼 LinkedIn: [[linkedin.com/in/ahmed-pervaiz](https://www.linkedin.com/in/ahmad-pervaiz-7b06ba351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)](https://linkedin.com/in/ahmed-pervaiz)
+
 
 ---
 
