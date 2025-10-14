@@ -1,7 +1,9 @@
 # Ahmed Pervaiz
 
 <div align="center">
-  <img src="https://media.giphy.com/media/LMt9638dO8dftAjtco/giphy.gif" width="600" height="300"/>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWZma
+  jJ5aW93dWk2ZmV0dmlvdHhxejVkd254aW1sdjV0bXQ0NHJodiZlcD12MV9naWZzX3NlYXJja
+  CZjdD1n/iPj5oRtJzQGxwzuCKV/giphy.gif" width="600" height="300"/>
   <br>
   <em>"The only way to do great work is to love what you do." - Steve Jobs</em>
 </div>
