@@ -13,6 +13,7 @@
 	- [🛠️ Skills {#skills}](#️-skills-skills)
 	- [📂 My GitHub Repositories {#my-github-repositories}](#-my-github-repositories-my-github-repositories)
 	- [📊 Stats \& GitHub Activity {#stats--github-activity}](#-stats--github-activity-stats--github-activity)
+	- [](#)
 	- [✨ Contact Me {#contact-me}](#-contact-me-contact-me)
 	- [🚀 My Goals {#my-goals}](#-my-goals-my-goals)
 
@@ -54,14 +55,14 @@ Here are some of my projects that are in progress:
 ## 📊 Stats & GitHub Activity {#stats--github-activity}
 <div align="center">
 
-<image-card alt="Ahmed's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ahmedpervaiz&show_icons=true&theme=radical&hide_border=true" ></image-card>
+![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmedpervaiz&show_icons=true&theme=radical&hide_border=true)
 
-<image-card alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedpervaiz&layout=compact&theme=radical&hide_border=true" ></image-card>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedpervaiz&layout=compact&theme=radical&hide_border=true)
 
-<image-card alt="Streak Stats" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedpervaiz&theme=radical" ></image-card>
+<!-- Streak is empty for now; add back once you have activity -->
+<!-- ![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=ahmedpervaiz&theme=radical) -->
 
 </div>
-
 ---
 
 ## ✨ Contact Me {#contact-me}
